@@ -3,8 +3,9 @@
     <div class="categories">
         <?php foreach ($categories as $categoria) { ?>
             <div class="categoria" onClick="mostraProductes(<?php echo $categoria['id']; ?>);">
-                <img src="<?php echo $categoria['imatge']; ?>" alt="<?php echo $categoria['nom']; ?>">
-                <h3><?php echo $categoria['nom']; ?></h3>
+                <img src="<?php echo $categoria['imatge']; ?>" alt="<?php echo htmlentities($categoria['nom'], ENT_QUOTES | ENT_HTML5, 'UTF-8'); ?>">
+                <!-- htmlentities: si el nom té codi (<script>...) es mostra com a text i no s'executa (XSS) -->
+                <h3><?php echo htmlentities($categoria['nom'], ENT_QUOTES | ENT_HTML5, 'UTF-8'); ?></h3>
                 <span>Veure peces →</span>
             </div>
         <?php } ?>

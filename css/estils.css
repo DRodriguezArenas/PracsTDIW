@@ -57,6 +57,11 @@ header {
     color: #c9a227;
 }
 
+.menu-principal {
+    flex: 1;
+    text-align: center;
+}
+
 .menu-principal a {
     margin: 0 20px;
     font-size: 12px;
@@ -72,8 +77,6 @@ header {
 
 .menu-usuari {
     position: relative;
-    width: 200px;
-    text-align: right;
 }
 
 #boto-usuari {
@@ -114,6 +117,47 @@ header {
 #desplegable a:hover {
     background-color: #1f1f1f;
     color: #c9a227;
+}
+
+.salutacio {
+    padding: 6px 20px 10px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #2b2b2b;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 20px;
+    color: #c9a227;
+}
+
+/* ---------- Resum del cabàs (capçalera) ---------- */
+
+#resum-cabas {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 14px;
+    padding: 0 16px;
+    height: 42px;
+    border: 1px solid #2b2b2b;
+    border-radius: 21px;
+    font-size: 13px;
+}
+
+#resum-cabas:hover {
+    border-color: #c9a227;
+}
+
+#resum-cabas img {
+    width: 20px;
+}
+
+.num-productes {
+    min-width: 20px;
+    padding: 1px 6px;
+    border-radius: 10px;
+    background-color: #c9a227;
+    color: #0e0e0e;
+    font-weight: 600;
+    text-align: center;
 }
 
 /* ---------- Botons ---------- */
@@ -411,6 +455,90 @@ body.veient-producte .valors {
     display: inline-block;
     width: 150px;
     color: #9d978d;
+}
+
+#missatge-cabas {
+    min-height: 22px;
+    margin: 12px 0 0;
+    font-size: 14px;
+    color: #c9a227;
+}
+
+/* ---------- Pàgina del cabàs ---------- */
+
+.cabas {
+    width: 900px;
+    margin: 0 auto;
+}
+
+.cabas h2 {
+    margin-bottom: 30px;
+    font-size: 46px;
+    text-align: center;
+}
+
+.cabas-buit {
+    text-align: center;
+    color: #9d978d;
+}
+
+.cabas table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cabas th {
+    padding: 12px 10px;
+    border-bottom: 1px solid #2b2b2b;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #9d978d;
+}
+
+.cabas td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #2b2b2b;
+}
+
+.cabas td img {
+    width: 90px;
+    height: 90px;
+    display: block;
+}
+
+.cabas td:nth-child(2) {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 22px;
+}
+
+.talla {
+    display: block;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 12px;
+    color: #9d978d;
+}
+
+.cabas-total {
+    margin: 30px 0;
+    text-align: right;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #9d978d;
+}
+
+.cabas-total span {
+    margin-left: 15px;
+    font-size: 30px;
+    letter-spacing: 0;
+    color: #c9a227;
+}
+
+.cabas-botons {
+    text-align: right;
 }
 
 /* ---------- Valors (portada) ---------- */

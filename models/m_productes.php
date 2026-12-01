@@ -28,4 +28,13 @@ function consultaTalles($connexio, $idProducte){
     $consulta = pg_query_params($connexio, $sql, array($idProducte)) or die("Error sql");
     return pg_fetch_all($consulta);
 }
+
+// Una talla concreta amb les dades del seu producte (per afegir-la al cabàs)
+function consultaTalla($connexio, $idTalla){
+    $sql = 'SELECT talla.id, talla.talla, talla.estoc, producte.nom, producte.preu, producte.imatge
+            FROM talla JOIN producte ON producte.id = talla.id_producte
+            WHERE talla.id = $1';
+    $consulta = pg_query_params($connexio, $sql, array($idTalla)) or die("Error sql");
+    return pg_fetch_assoc($consulta);
+}
 ?>

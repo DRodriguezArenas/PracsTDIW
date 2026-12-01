@@ -10,7 +10,6 @@
         <p class="detall-preu"><?php echo $producte['preu']; ?> €</p>
         <p class="detall-descripcio"><?php echo $producte['descripcio']; ?></p>
 
-        <!-- Encara no és funcional: el cabàs es farà a la sessió 4 -->
         <form>
             <label for="talla">Talla</label>
             <select id="talla" name="talla">
@@ -22,8 +21,9 @@
             <label for="quantitat">Quantitat</label>
             <input type="number" id="quantitat" name="quantitat" value="1" min="1">
 
-            <button type="button" class="boto">Afegir al cabàs</button>
+            <button type="button" class="boto" onClick="afegeixCabas();">Afegir al cabàs</button>
         </form>
+        <p id="missatge-cabas"></p>
 
         <ul class="detall-dades">
             <li><span>Material</span> <?php echo $producte['material']; ?></li>

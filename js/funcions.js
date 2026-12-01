@@ -23,6 +23,25 @@ function tancaProducte(){
     document.getElementById("productes").scrollIntoView();
 }
 
+// Afegeix el producte al cabàs sense recarregar la pàgina (FETCH)
+async function afegeixCabas(){
+    var talla = document.getElementById("talla").value;
+    var quantitat = document.getElementById("quantitat").value;
+
+    var resposta = await fetch("index.php?accio=afegir-cabas&talla=" + talla + "&quantitat=" + quantitat);
+    var respostaTxt = await resposta.text();
+    document.getElementById("missatge-cabas").innerHTML = respostaTxt;   // "afegit" o l'error
+
+    actualitzaResumCabas();
+}
+
+// Torna a demanar el resum del cabàs de la capçalera (nombre de productes i total)
+async function actualitzaResumCabas(){
+    var resposta = await fetch("index.php?accio=resum-cabas");
+    var respostaTxt = await resposta.text();
+    document.getElementById("resum-cabas").innerHTML = respostaTxt;
+}
+
 // Menú desplegable d'usuari amb jQuery
 $(document).ready(function(){
     $("#boto-usuari").click(function(){

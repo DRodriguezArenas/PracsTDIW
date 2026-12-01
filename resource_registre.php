@@ -12,6 +12,11 @@
 
 <header>
     <?php require __DIR__ . '/controladors/c_menu.php'; ?>
+
+    <!-- Cabàs visible a tot el web (s'actualitza amb FETCH en afegir productes) -->
+    <a href="index.php?accio=cabas" id="resum-cabas">
+        <?php require __DIR__ . '/controladors/c_resum_cabas.php'; ?>
+    </a>
 </header>
 
 <main>

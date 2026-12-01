@@ -1,3 +1,9 @@
+<?php
+// resource_login.php
+// El controlador va al principi, abans de cap HTML, perquè si el login és
+// correcte ha de poder redirigir a la portada amb header().
+require __DIR__ . '/controladors/c_login.php';
+?>
 <!DOCTYPE html>
 <html lang="ca">
 <head>
@@ -12,12 +18,20 @@
 
 <header>
     <?php require __DIR__ . '/controladors/c_menu.php'; ?>
+
+    <!-- Cabàs visible a tot el web (s'actualitza amb FETCH en afegir productes) -->
+    <a href="index.php?accio=cabas" id="resum-cabas">
+        <?php require __DIR__ . '/controladors/c_resum_cabas.php'; ?>
+    </a>
 </header>
 
 <main>
-    <!-- De moment no és funcional: l'inici de sessió es fa a la sessió 4 -->
-    <form class="formulari">
+    <form class="formulari" method="post" action="index.php?accio=login">
         <h2>Iniciar sessió</h2>
+
+        <?php if ($missatge != "") { ?>
+            <p class="avis"><?php echo $missatge; ?></p>
+        <?php } ?>
 
         <label for="email">Correu electrònic</label>
         <input type="email" id="email" name="email" required>

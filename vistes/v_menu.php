@@ -14,6 +14,7 @@
 
     <ul id="desplegable">
         <?php if ($usuariIdentificat) { ?>
+            <li class="salutacio">Hola, <?php echo $nomUsuari; ?></li>
             <li><a href="index.php?accio=compte">El meu compte</a></li>
             <li><a href="index.php?accio=compres">Les meves compres</a></li>
             <li><a href="index.php?accio=logout">Tancar sessió</a></li>
