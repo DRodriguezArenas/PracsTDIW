@@ -654,3 +654,220 @@ footer {
     letter-spacing: 7px;
     color: #c9a227;
 }
+
+/* ==========================================================
+   SESSIÓ 5
+   ========================================================== */
+
+.centrat {
+    text-align: center;
+}
+
+/* ---------- Cercador (capçalera) ---------- */
+
+.cercador input {
+    width: 190px;
+    padding: 10px 16px;
+    border: 1px solid #2b2b2b;
+    border-radius: 21px;
+    background-color: #0e0e0e;
+    color: #f2efe9;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.cercador input:focus {
+    outline: none;
+    border-color: #c9a227;
+}
+
+.cercador {
+    margin-right: 14px;
+}
+
+/* ---------- Imatge de perfil al botó d'usuari ---------- */
+
+#boto-usuari .avatar {
+    width: 40px;
+    height: 40px;
+    margin: -10px;               /* ocupa tot el botó rodó */
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ---------- Cabàs: modificar i eliminar ---------- */
+
+.form-quantitat input {
+    width: 60px;
+    padding: 6px;
+    background-color: #0e0e0e;
+    border: 1px solid #2b2b2b;
+    color: #f2efe9;
+    font-family: inherit;
+}
+
+.form-quantitat button {
+    padding: 6px 10px;
+    border: 1px solid #2b2b2b;
+    background: none;
+    color: #c9a227;
+    cursor: pointer;
+}
+
+.form-quantitat button:hover {
+    border-color: #c9a227;
+}
+
+.eliminar {
+    font-size: 26px;
+    color: #9d978d;
+}
+
+.eliminar:hover {
+    color: #c9a227;
+}
+
+/* ---------- Confirmació i llistat de comandes ---------- */
+
+.confirmacio,
+.comandes {
+    width: 800px;
+    margin: 0 auto;
+}
+
+.confirmacio {
+    text-align: center;
+}
+
+.confirmacio h2,
+.comandes h2 {
+    margin-bottom: 15px;
+    font-size: 46px;
+    text-align: center;
+}
+
+.confirmacio-text {
+    color: #9d978d;
+}
+
+.linies-comanda {
+    margin: 25px 0 0;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+}
+
+.linies-comanda li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #2b2b2b;
+}
+
+.linies-comanda img {
+    width: 70px;
+    height: 70px;
+}
+
+.linia-nom {
+    flex: 1;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 22px;
+}
+
+.linia-nom small {
+    display: block;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 12px;
+    color: #9d978d;
+}
+
+.comanda {
+    margin-top: 40px;
+    padding: 25px 30px;
+    background-color: #161616;
+    border: 1px solid #2b2b2b;
+}
+
+.comanda-capcalera {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #c9a227;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #c9a227;
+}
+
+.comanda-total {
+    margin: 20px 0 0;
+    text-align: right;
+    color: #9d978d;
+}
+
+.comanda-total span {
+    margin-left: 10px;
+    font-size: 22px;
+    color: #c9a227;
+}
+
+/* ---------- Perfil ---------- */
+
+.formulari-perfil {
+    width: 560px;
+}
+
+.formulari label small {
+    letter-spacing: 0;
+    text-transform: none;
+    font-weight: normal;
+}
+
+.perfil-imatge {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.perfil-imatge img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 1px solid #c9a227;
+    object-fit: cover;
+}
+
+.perfil-imatge .sense-imatge {
+    box-sizing: border-box;
+    padding: 28px;
+    background-color: #0e0e0e;
+}
+
+.perfil-imatge label {
+    margin-top: 0;
+}
+
+.perfil-imatge input {
+    padding: 8px;
+    font-size: 13px;
+}
+
+.perfil-imatge small {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: #9d978d;
+}
+
+.dues-columnes {
+    display: flex;
+    gap: 20px;
+}
+
+.dues-columnes div {
+    flex: 1;
+}

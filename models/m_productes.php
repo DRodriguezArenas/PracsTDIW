@@ -37,4 +37,21 @@ function consultaTalla($connexio, $idTalla){
     $consulta = pg_query_params($connexio, $sql, array($idTalla)) or die("Error sql");
     return pg_fetch_assoc($consulta);
 }
+
+// Resta unitats de l'estoc d'una talla (quan es compra)
+function restaEstoc($connexio, $idTalla, $quantitat){
+    $sql = 'UPDATE talla SET estoc = estoc - $1 WHERE id = $2';
+    pg_query_params($connexio, $sql, array($quantitat, $idTalla)) or die("Error sql");
+}
+
+// Cercador: productes on el nom o la descripció contenen el text
+// (ILIKE és com LIKE però sense distingir majúscules i minúscules)
+function cercaProductes($connexio, $text){
+    $sql = 'SELECT id, nom, preu, imatge, material
+            FROM producte
+            WHERE actiu = TRUE AND (nom ILIKE $1 OR descripcio ILIKE $1)
+            ORDER BY nom';
+    $consulta = pg_query_params($connexio, $sql, array("%" . $text . "%")) or die("Error sql");
+    return pg_fetch_all($consulta);
+}
 ?>

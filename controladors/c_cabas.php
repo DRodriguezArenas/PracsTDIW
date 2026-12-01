@@ -11,5 +11,14 @@ if (isset($_SESSION['cabas'])) {
     }
 }
 
+// Missatge d'error de "modificar quantitat" (es mostra una sola vegada)
+$missatge = "";
+if (isset($_SESSION['missatge_cabas'])) {
+    $missatge = $_SESSION['missatge_cabas'];
+    unset($_SESSION['missatge_cabas']);
+}
+
+$usuariIdentificat = isset($_SESSION['id_usuari']);
+
 include __DIR__ . "/../vistes/v_cabas.php";
 ?>

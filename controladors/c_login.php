@@ -20,6 +20,7 @@ if (isset($_POST['email'])) {
         if ($usuari && password_verify($_POST['password'], $usuari['password'])) {
             $_SESSION['id_usuari']  = $usuari['id'];
             $_SESSION['nom_usuari'] = $usuari['nom'];
+            $_SESSION['imatge_usuari'] = $usuari['imatge_perfil'];
             header("Location: index.php");     // anem a la portada ja identificats
             exit();
         } else {
